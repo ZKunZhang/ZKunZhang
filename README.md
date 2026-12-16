@@ -1,13 +1,15 @@
 # Hi, I'm Zhaokun Zhang 👋
 
-I'm a senior frontend developer working with **Vue, React, and TypeScript**. My frontend work ranges from Vue reactivity to the details of how a chat app displays an answer. I also build Chrome extensions and local tools for design reviews, coding, and research.
+I'm a senior frontend developer working with **Vue, React, and TypeScript**. I build tools that help developers inspect a design, manage coding agents, and trace research back to its sources.
+
+I also like taking frontend frameworks apart. I’ve written small implementations of [Vue Router](https://github.com/ZKunZhang/Code-Vue-Router), [Vuex](https://github.com/ZKunZhang/Code-Vuex), and [Promises](https://github.com/ZKunZhang/CodePromise) to explore how nested routes, shared state, and asynchronous chains work.
 
 ## 🌐 Open source contributions
 
 | Project | What I've worked on |
 | --- | --- |
-| **[Vue Core](https://github.com/vuejs/core)** | Proposed changes to how Vue handles computed values in development and validates component props. |
-| **[VueUse](https://github.com/vueuse/vueuse)** | Added support for Vue’s Vapor mode to composables that share state within a component tree. |
+| **[Vue Core](https://github.com/vuejs/core)** | Proposed fixes for redundant computed updates in development and crashes during prop validation. |
+| **[VueUse](https://github.com/vueuse/vueuse)** | Added Vue Vapor support to `provideLocal` and `injectLocal` for sharing state across components. |
 | **[RAGFlow](https://github.com/infiniflow/ragflow)** | Improved PDF and JSON Lines parsing and fixed how saved search apps select a reranking model. |
 | **[WeKnora](https://github.com/Tencent/WeKnora)** | Proposed ways to manage uploaded documents and see which ones informed a chat answer. |
 | **[Cherry Studio](https://github.com/CherryHQ/cherry-studio)** | Improved image previews, copying chat replies, and localization across the app. |
@@ -15,18 +17,26 @@ I'm a senior frontend developer working with **Vue, React, and TypeScript**. My 
 
 ## Selected projects
 
-### From Figma to the browser
+### [Codex Workbench](https://github.com/ZKunZhang/codex-workbench) · React, TypeScript, Node.js
 
-I built two Chrome extensions for different stages of the same task. **[Figma Node Inspector](https://github.com/ZKunZhang/figma-node-inspector)** turns copied Figma layers into a tree of nodes and CSS properties. Once the page is running, **[Overlay Align](https://github.com/ZKunZhang/Overlay-Align)** lets me place the design over it and adjust the opacity to see where the two diverge.
+The workbench shows **which coding sessions need attention** by putting pending approvals, unanswered questions, and errors at the top of one local dashboard.
 
-### Local tools for coding and research
+It connects to the Codex App Server and uses the existing login and permissions. Opening a past session keeps it read-only until I explicitly reconnect. I can review what happened without restarting the task.
 
-- **[Codex Workbench](https://github.com/ZKunZhang/codex-workbench)** brings multiple Codex sessions into one local web interface. It reuses the existing Codex login, model settings, and permissions.
-- **[SourceBrief](https://github.com/ZKunZhang/sourcebrief)** combines local notes and Hacker News results into a brief with numbered citations. Each excerpt links back to its source, and the tool works offline with local files.
+### From Figma to the browser · Chrome extensions
 
-### Building a developer community
+I built two tools for opposite ends of a UI review.
 
-**[码栈](https://github.com/ZKunZhang/juejin-demo)** brings articles, short posts, and courses together with a creator dashboard. The public site and admin panel are both built with React and Vite, sharing a Fastify API backed by PostgreSQL.
+- **Before coding**, [Figma Node Inspector](https://github.com/ZKunZhang/figma-node-inspector) turns copied layers into a node tree and exports CSS properties as JSON, without a Figma API token.
+- **After coding**, [Overlay Align](https://github.com/ZKunZhang/Overlay-Align) places the design over the live page. I can line it up one pixel at a time, lock it in place, and still interact with the page underneath.
+
+### [SourceBrief](https://github.com/ZKunZhang/sourcebrief) · Python
+
+A command-line tool that combines local notes and Hacker News results into a brief with numbered citations. When two entries share a URL, it keeps the local notes. If the search fails, it flags the failure and still produces a brief from the available local material.
+
+### [码栈](https://github.com/ZKunZhang/juejin-demo) · React, Fastify, PostgreSQL
+
+A developer community with articles, short posts, courses, and a creator dashboard. The reader site and admin panel share a Fastify API, with Prisma migrations tracking changes to the PostgreSQL schema.
 
 ---
 
