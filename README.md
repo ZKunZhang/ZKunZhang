@@ -11,16 +11,12 @@ I'm a senior frontend developer working with Vue, React, and TypeScript. I also 
 
 ## Open source
 
-### Merged contributions
+I contribute to the Vue ecosystem and AI tools, with a focus on frontend behavior, document processing, and reliability.
 
-- **RAGFlow** — Fixed [PDF page range validation](https://github.com/infiniflow/ragflow/pull/22897) and [reranker selection for saved Search Apps](https://github.com/infiniflow/ragflow/pull/22937).
-- **Cherry Studio** — Fixed [the initial preview size of small SVGs](https://github.com/CherryHQ/cherry-studio/pull/28071) and [restored missing inline metrics in copied replies](https://github.com/CherryHQ/cherry-studio/pull/27146).
-- **DS-Bot** — Added [a regression test for session recovery](https://github.com/Fei-Craft/DS-Bot/pull/3473) to check that the previous session segment is archived before recovery starts.
-- **VueUse** — Added [Vue Vapor support for `provideLocal` and `injectLocal`](https://github.com/vueuse/vueuse/pull/5050).
+- **Vue ecosystem** · [Vue Core](https://github.com/vuejs/core) · [VueUse](https://github.com/vueuse/vueuse)
+- **Search and knowledge management** · [RAGFlow](https://github.com/infiniflow/ragflow) · [WeKnora](https://github.com/Tencent/WeKnora)
+- **AI assistants** · [Cherry Studio](https://github.com/CherryHQ/cherry-studio) · [DS-Bot](https://github.com/Fei-Craft/DS-Bot)
 
-### Proposed changes
-
-- **Vue Core** — [Avoid unnecessary computed recalculations in development](https://github.com/vuejs/core/pull/13880) and [prevent invalid prop types from crashing validation](https://github.com/vuejs/core/pull/14042).
-- **WeKnora** — Let users [rename uploaded documents in place](https://github.com/Tencent/WeKnora/pull/6041) and [see referenced documents below each answer](https://github.com/Tencent/WeKnora/pull/6042).
+---
 
 [掘金](https://juejin.cn/user/2999123452110574) · [X](https://x.com/zhaokunZhang2)
